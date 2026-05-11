@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Premium SaaS Palette -->
+    <color name="primary">#0F172A</color> <!-- Deep Slate -->
+    <color name="primary_accent">#3B82F6</color> <!-- Modern Blue -->
+    <color name="primary_light">#EFF6FF</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <color name="secondary">#10B981</color>
+    <color name="on_secondary">#FFFFFF</color>
+
+    <!-- Backgrounds -->
+    <color name="background">#F8FAFC</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F1F5F9</color>
+    <color name="on_background">#1E293B</color>
+    <color name="on_surface">#1E293B</color>
+
+    <!-- Status -->
+    <color name="success">#22C55E</color>
+    <color name="error">#EF4444</color>
+    <color name="warning">#F59E0B</color>
+
+    <!-- Glassmorphism -->
+    <color name="glass_white">#B3FFFFFF</color>
+    <color name="glass_border">#33FFFFFF</color>
+    <color name="glass_dark">#1A000000</color>
+
+    <!-- Neutrals -->
+    <color name="outline">#E2E8F0</color>
+    <color name="text_main">#0F172A</color>
+    <color name="text_muted">#64748B</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Gradients -->
+    <color name="mesh_1">#3B82F6</color>
+    <color name="mesh_2">#2DD4BF</color>
+    <color name="mesh_3">#8B5CF6</color>
+</resources>

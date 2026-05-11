@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="300dp"
+    android:viewportWidth="300"
+    android:viewportHeight="300">
+    <!-- Outer HUD Corners -->
+    <path
+        android:pathData="M50,20 L20,20 L20,50"
+        android:strokeWidth="4"
+        android:strokeColor="#FFFFFF" />
+    <path
+        android:pathData="M250,20 L280,20 L280,50"
+        android:strokeWidth="4"
+        android:strokeColor="#FFFFFF" />
+    <path
+        android:pathData="M50,280 L20,280 L20,250"
+        android:strokeWidth="4"
+        android:strokeColor="#FFFFFF" />
+    <path
+        android:pathData="M250,280 L280,280 L280,250"
+        android:strokeWidth="4"
+        android:strokeColor="#FFFFFF" />
+    <!-- Inner Target Circle -->
+    <path
+        android:pathData="M150,150 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFF"
+        android:strokeAlpha="0.4" />
+</vector>
